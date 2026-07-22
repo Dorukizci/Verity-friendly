@@ -12,6 +12,7 @@ This mod is not fully tested yet. Please share your feedback in the Issues secti
 - Text-to-speech with multiple providers (Kokoro, Ollama, Native)
 - Multiple AI providers (OpenAI, Ollama, local models)
 - Configurable via Forge config
+- This mod does not contain any horror elements.
 
 ### Requirements
 - Minecraft Forge
@@ -48,6 +49,7 @@ TR
 - Coklu TTS saglayicilari (Kokoro, Ollama, Native)
 - Coklu AI saglayicisi (OpenAI, Ollama, yerel modeller)
 - Forge config uzerinden yapilandirma
+- Bu modda korku ogeleri bulunmamaktadir.
 
 ### Gereksinimler
 - Minecraft Forge
